@@ -1,3 +1,5 @@
+<p align="center"><img src="/notedindia-logo-512.png" width="128" alt="Notedindia logo"></p>
+
 # Notedindia
 
 A private, offline notes app for Android, built with Kotlin, Jetpack Compose and Material 3.
