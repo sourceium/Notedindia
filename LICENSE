@@ -1,0 +1,14 @@
+Copyright (c) 2026 Subhojit Haldar (HaldarAi). All rights reserved.
+
+The source code, design and other original material of Notedindia belong to
+Subhojit Haldar. No permission is granted to copy, modify, distribute,
+sublicense or sell them without prior written permission from the owner,
+except for the rights GitHub's Terms of Service give users to view and fork
+public repositories.
+
+This software is provided "as is", without warranty of any kind. The owner is
+not liable for any claim, damage or data loss arising from its use.
+
+Third-party components, including AndroidX, Jetpack Compose and Kotlin, are
+not covered by this notice. They remain under their own licenses, mainly the
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
